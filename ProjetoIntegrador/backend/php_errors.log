@@ -1,0 +1,16 @@
+[10-Nov-2023 20:38:09 America/Fortaleza] PHP Notice:  Undefined variable: mensagem in D:\Sites\ProjetoIntegrador\backend\usuarios_cad.php on line 57
+[10-Nov-2023 20:38:25 America/Fortaleza] PHP Notice:  Undefined variable: mensagem in D:\Sites\ProjetoIntegrador\backend\usuarios_cad.php on line 57
+[19-Nov-2023 14:44:25 America/Fortaleza] PHP Notice:  Undefined variable: autor in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 55
+[19-Nov-2023 14:45:02 America/Fortaleza] PHP Notice:  Undefined variable: autor in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 55
+[19-Nov-2023 14:45:49 America/Fortaleza] PHP Notice:  Undefined variable: autor in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 55
+[19-Nov-2023 14:45:58 America/Fortaleza] PHP Notice:  Undefined variable: autor in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 55
+[19-Nov-2023 14:46:08 America/Fortaleza] PHP Notice:  Undefined variable: autor in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 55
+[19-Nov-2023 14:46:13 America/Fortaleza] PHP Notice:  Undefined variable: autor in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 55
+[19-Nov-2023 14:48:09 America/Fortaleza] PHP Notice:  Undefined index: categoria in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 28
+[19-Nov-2023 14:48:09 America/Fortaleza] PHP Notice:  Undefined variable: autor in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 56
+[19-Nov-2023 14:48:16 America/Fortaleza] PHP Notice:  Undefined index: categoria in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 28
+[19-Nov-2023 14:48:16 America/Fortaleza] PHP Notice:  Undefined variable: autor in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 56
+[19-Nov-2023 15:54:32 America/Fortaleza] PHP Notice:  Undefined variable: last_id in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 32
+[19-Nov-2023 15:55:20 America/Fortaleza] PHP Notice:  Undefined index: categoria in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 28
+[19-Nov-2023 15:55:27 America/Fortaleza] PHP Notice:  Undefined index: categoria in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 28
+[19-Nov-2023 16:03:54 America/Fortaleza] PHP Notice:  Undefined index: categoria in D:\Sites\ProjetoIntegrador\backend\produtos_cad.php on line 28
